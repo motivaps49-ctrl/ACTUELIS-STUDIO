@@ -1,0 +1,6 @@
+{
+  "name": "Draftsmith Studio",
+  "description": "A precision workspace for character draftsmen and concept artists. Transform identity into hand-crafted monochrome studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Image Generation", "Image to Sketch"]
+}
